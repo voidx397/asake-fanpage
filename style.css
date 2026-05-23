@@ -1,0 +1,157 @@
+
+/* Color Palette & Custom Settings */
+:root {
+    --dark-bg: #0f0f11;       /* Deep rich obsidian black */
+    --card-bg: #18181c;       /* Dark grey surface for cards */
+    --accent-gold: #ffcc00;   /* Bright gold for emphasis */
+    --text-primary: #ffffff;  /* High contrast text */
+    --text-muted: #b3b3b6;     /* Secondary soft text */
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: var(--dark-bg);
+    color: var(--text-primary);
+}
+
+/* Cinematic Top Banner Layout */
+.hero-banner {
+    position: relative;
+    background: linear-gradient(135deg, #111 0%, #222 100%);
+    text-align: center;
+    padding: 5rem 1rem;
+    border-bottom: 3px solid var(--accent-gold);
+}
+
+.hero-tagline {
+    color: var(--accent-gold);
+    font-size: 0.85rem;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.hero-banner h1 {
+    font-size: 4rem;
+    margin: 0;
+    letter-spacing: 6px;
+    font-weight: 900;
+}
+
+.hero-sub {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    margin-top: 0.5rem;
+    font-style: italic;
+}
+
+/* Two-Column Responsive Layout Block */
+.grid-container {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 25px;
+}
+
+/* Responsive collapse for small computer displays or phones */
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Floating Interactive Card System */
+.card {
+    background-color: var(--card-bg);
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #282830;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(255, 204, 0, 0.1);
+}
+
+/* Image Formatting Card */
+.visual-card {
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.profile-pic {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Section Header Badging */
+.section-title {
+    margin-top: 0;
+    font-size: 1.6rem;
+    color: var(--accent-gold);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.bio-text {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+}
+
+/* Spans full grid row across the bottom layout layer */
+.full-width-row {
+    grid-column: 1 / -1;
+}
+
+/* Milestone List & Custom Badges */
+.milestone-list {
+    list-style: none;
+    padding: 0;
+}
+
+.milestone-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid #282830;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: var(--text-muted);
+}
+
+.milestone-list li:last-child {
+    border-bottom: none;
+}
+
+.highlight-badge {
+    background-color: var(--accent-gold);
+    color: var(--dark-bg);
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.85rem;
+    min-width: 50px;
+    text-align: center;
+}
+
+/* Minimalist Dark Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #555;
+    font-size: 0.85rem;
+    margin-top: 60px;
+}
